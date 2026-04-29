@@ -1,0 +1,14 @@
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\exception\ErrorResponse.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\controller\OrderController.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\EcommerceApplication.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\entity\Product.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\exception\BadRequestException.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\exception\GlobalExceptionHandler.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\repository\ProductRepository.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\service\ProductService.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\config\WebConfig.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\repository\OrderRepository.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\controller\ProductController.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\entity\Order.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\service\OrderService.java
+C:\Users\MCA\.gemini\antigravity\scratch\ecommerce\src\main\java\com\example\ecommerce\exception\ResourceNotFoundException.java

@@ -1,0 +1,16 @@
+com\example\ecommerce\service\ProductService.class
+com\example\ecommerce\entity\Order$OrderBuilder.class
+com\example\ecommerce\exception\BadRequestException.class
+com\example\ecommerce\controller\ProductController.class
+com\example\ecommerce\repository\OrderRepository.class
+com\example\ecommerce\entity\Product$ProductBuilder.class
+com\example\ecommerce\controller\OrderController.class
+com\example\ecommerce\EcommerceApplication.class
+com\example\ecommerce\entity\Product.class
+com\example\ecommerce\config\WebConfig.class
+com\example\ecommerce\repository\ProductRepository.class
+com\example\ecommerce\exception\GlobalExceptionHandler.class
+com\example\ecommerce\entity\Order.class
+com\example\ecommerce\exception\ErrorResponse.class
+com\example\ecommerce\exception\ResourceNotFoundException.class
+com\example\ecommerce\service\OrderService.class
