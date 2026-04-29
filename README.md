@@ -1,4 +1,4 @@
-# ShopNova E-Commerce API & Web Application
+#  E-Commerce API & Web Application
 
 A full-stack, responsive E-Commerce application with a robust REST API backend built using Spring Boot and a modern, premium web UI built with Vanilla HTML/CSS/JS.
 
